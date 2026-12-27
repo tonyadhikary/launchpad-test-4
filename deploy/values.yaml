@@ -1,0 +1,5 @@
+# What Launchpad runs. The release workflow writes the tag; everything else is yours to edit.
+name: launchpad-test-4
+image:
+  repository: ghcr.io/tonyadhikary/launchpad-test-4
+  tag: "" # written by the release workflow

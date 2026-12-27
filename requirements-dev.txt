@@ -1,0 +1,12 @@
+-r requirements.txt
+httpx2==2.18.2
+pytest==9.2.0
+ruff==0.17.8
+
+# Needed by the packages above.
+httpcore2==2.18.2
+iniconfig==2.3.1
+packaging==26.4
+pluggy==1.7.0
+Pygments==2.21.1
+truststore==0.10.5
