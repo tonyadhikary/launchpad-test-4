@@ -12,7 +12,7 @@ def create_app() -> FastAPI:
 
     @app.get("/")
     def home():
-        return {"service": "launchpad-test-4", "version": version, "release": 2}
+        return {"service": "launchpad-test-4", "version": version}
 
     # Launchpad sends traffic only while this answers.
     @app.get("/healthz")
